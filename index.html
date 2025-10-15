@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio — Exact Figma Copy</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="nav">
+    <div class="brand">
+      <div class="avatar">
+        <img src="images/IMG20250814092544.jpg" alt="avatar" />
+      </div>
+      <div class="brand-text">
+        <h1>My<span>Portfolio</span></h1>
+        <p class="subtitle">creative • links • gallery</p>
+      </div>
+    </div>
+
+    <nav class="menu">
+      <a href="#home" class="menu-link">Home</a>
+      <a href="#about" class="menu-link">About</a>
+      <a href="#links" class="menu-link">Links</a>
+      <a href="#pictures" class="menu-link">Pictures</a>
+      <a href="#contact" class="menu-link">Contacts</a>
+    </nav>
+  </header>
+
+  <section id="home" class="section hero">
+    <div class="hero-left">
+      <h2 class="hero-title">Hi, I'm <span class="name">BELLO, REUGENNE T.</span></h2>
+      <div class="hero-actions">
+        <button class="btn primary" onclick="scrollTo('about')">About me</button>
+       
+      </div>
+      <div class="meta-row">
+        <div class="meta">
+        <span>AGE -</span>
+          <strong>20 years old</strong>
+        </div>
+        <div class="meta">
+        <span>ADRESS - </span>
+          <strong>Tungawan Zamboanga Sibugay</strong>
+        </div>
+        <div class="meta">
+        <span>SCHOOL ADRESS -</span>
+          <strong>Sibugay Technical Institute Inc.(STII)</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      
+    </div>
+  </section>
+
+  <section id="about" class="section about">
+    <h2 class="section-title">About</h2>
+    <div class="about-grid">
+      <div class="about-left">
+        <p class="about-text">
+                  I’m Reugenne T. Bello, 20 years old, from Tungawan 
+Zamboang Sibugay Province,a person who finds joy and creativity in capturing moments through photography. Ever since I started taking pictures, I’ve been fascinated by how a single image can tell a story, express emotion, and preserve memories that words sometimes can’t describe. Photography has become more than just a hobby for me — it’s a way of seeing the world from different perspectives. Whether it’s the beauty of nature, the energy of people, or the simplicity of everyday life, I love finding meaning in every frame I take.
+
+Aside from photography, I enjoy exploring new places and observing the small details that others might overlook. I believe that each photograph holds a piece of time that will never come again, and that’s what makes it so special. My goal is to keep improving my skills, experiment with styles, and someday inspire others through my photos.
+
+For me, taking pictures is not only about what I see but also about what I feel — it’s a reflection of my personality, my emotions, and my creative vision. Every click of the camera reminds me that art can be found in every moment.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="links" class="section links">
+    <h2 class="section-title">Links</h2>
+    <div class="links-grid">
+      <a class="link-card" href="#" target="_blank">
+        <div class="link-icon">T</div>
+        <div class="link-body">
+          <h3>TikTok</h3>
+          <p></p>
+        </div>
+      </a>
+
+      <a class="link-card" href="#" target="_blank">
+        <div class="link-icon">F</div>
+        <div class="link-body">
+          <h3>Facebook</h3>
+          <p></p>
+        </div>
+      </a>
+
+      <a class="link-card" href="#" target="_blank">
+        <div class="link-icon">I</div>
+        <div class="link-body">
+          <h3>Instagram</h3>
+          <p></p>
+        </div>
+      </a>
+
+      <a class="link-card" href="#" target="_blank">
+        <div class="link-icon">D</div>
+        <div class="link-body">
+          <h3>Discord</h3>
+          <p></p>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <section id="pictures" class="section pictures">
+    <h2 class="section-title">Pictures</h2>
+
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="images/pic 1.webp" alt="pic1" />
+      </div>
+      <div class="gallery-item large">
+        <img src="images/pic 2.jpg" alt="pic2" />
+      </div>
+      <div class="gallery-item">
+        <img src="images/pic 3.jpg" alt="pic3" />
+      </div>
+
+    </div>
+  </section>
+
+  <section id="contact" class="section contact">
+    <h2 class="section-title">Contacts</h2>
+
+    <div class="contact-wrap">
+      <form id="contactForm">
+        <label>Name</label>
+        <input type="text" name="name" required placeholder="Your name" />
+
+        <label>Email</label>
+        <input type="email" name="email" required placeholder="Email Adress" />
+
+        <label>Message</label>
+        <textarea name="message" rows="5" required placeholder="Write your message..."></textarea>
+
+        <button type="submit" class="btn primary">Send</button>
+      </form>
+
+      <div class="contact-info">
+        <h3>Other Contacts</h3>
+        <p>Phone: —</p>
+        <p>Email: —</p>
+        <p>Location: —</p>
+      </div>
+    </div>
+  </section>
+
+  <div id="loginModal" class="modal" aria-hidden="true">
+    <div class="modal-inner">
+      <button class="modal-close" onclick="closeLoginMock()">✕</button>
+      <div class="login-left">
+        <img src="images/Screenshot 2025-10-13 234548.png" alt="login-ill" />
+      </div>
+      <div class="login-right">
+        <h2>Welcome Back</h2>
+        <p>Sign in to continue</p>
+        <form id="loginMockForm">
+          <input type="text" name="username" placeholder="Username" required />
+          <input type="password" name="password" placeholder="Password" required />
+          <button type="submit" class="btn primary">Sign in</button>
+        </form>
+        <p class="small">This is a visual mock — static demo only.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
